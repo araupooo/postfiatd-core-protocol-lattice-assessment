@@ -1,0 +1,42 @@
+PASS ledger.seq_monotonic
+PASS ledger.parent_hash_linkage
+PASS ledger.hash_deterministic
+PASS ledger.tamper_breaks_linkage
+PASS ledger.seq_gap_rejected_model
+PASS ledger.seq_regression_rejected_model
+PASS tx.valid
+PASS tx.replay_past_seq
+PASS tx.future_seq
+PASS tx.expired_last_ledger
+PASS tx.last_ledger_boundary_ok
+PASS tx.duplicate_id
+PASS tx.no_last_ledger_ok
+PASS fee.burn_exact
+PASS fee.zero
+PASS fee.insufficient_no_state_change
+PASS fee.exact_boundary
+PASS fee.negative_rejected
+PASS fee.cumulative_burn_1000x12
+fee_cumulative burned=12000 balance_after=8000
+quorum unl=1 effective=1 quorum=1
+PASS quorum.n1
+quorum unl=2 effective=2 quorum=2
+PASS quorum.n2
+quorum unl=3 effective=3 quorum=3
+PASS quorum.n3
+quorum unl=10 effective=10 quorum=7
+PASS quorum.n10
+quorum unl=15 effective=15 quorum=11
+PASS quorum.n15
+quorum unl=100 effective=100 quorum=67
+PASS quorum.n100
+quorum unl=1000 effective=1000 quorum=670
+PASS quorum.n1000
+quorum unl=100 effective=100 floor60=61
+PASS quorum.floor60_float32_61
+PASS quorum.effective_below_unl_floor
+PASS quorum.minority_cannot_validate
+UNTESTABLE live.consensus_close no node binary run
+UNTESTABLE live.tx_propagation no node binary run
+UNTESTABLE live.fork_choice no node binary run
+SUMMARY pass=29 fail=0 untestable=3

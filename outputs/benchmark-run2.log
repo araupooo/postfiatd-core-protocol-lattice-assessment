@@ -1,0 +1,60 @@
+date_utc: 2026-12-13T23:13:08Z
+platform: Linux-7.0.0-56-generic-x86_64-with-glibc2.39
+machine: x86_64
+python: 3.12.3
+cc: cc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+liboqs_build: present
+compile_cmd: cc -O3 -Wall -Wextra -I<liboqs>/include bench_lattice.c <liboqs>/lib/liboqs.a -lcrypto -o bench_lattice
+liboqs_version: 0.16.0
+scale: 5
+parameter_set: ML-DSA-44
+sizes_bytes: public_key=1312 secret_key=2560 signature=2420
+round_trip: OK
+tamper_rejected: OK
+operation                         n       min_us      mean_us    median_us       p95_us       max_us
+keypair                          40       27.321       28.771       27.957       29.605       48.953
+sign                            100       43.676       94.420       76.305      225.909      337.427
+verify                          200       29.354       30.807       29.495       38.438      135.273
+parameter_set: ML-DSA-65
+sizes_bytes: public_key=1952 secret_key=4032 signature=3309
+round_trip: OK
+tamper_rejected: OK
+operation                         n       min_us      mean_us    median_us       p95_us       max_us
+keypair                          40       46.580       48.050       47.075       56.845       66.970
+sign                            100       64.126      164.754      126.680      401.834      679.810
+verify                          200       47.061       48.245       47.241       56.364       74.011
+parameter_set: ML-DSA-87
+sizes_bytes: public_key=2592 secret_key=4896 signature=4627
+round_trip: OK
+tamper_rejected: OK
+operation                         n       min_us      mean_us    median_us       p95_us       max_us
+keypair                          40       68.142       71.418       68.963       82.083       98.819
+sign                            100       91.487      169.174      147.176      312.419      428.673
+verify                          200       69.164       72.942       72.529       83.164      124.838
+parameter_set: ML-KEM-512
+sizes_bytes: public_key=800 secret_key=1632 ciphertext=768 shared_secret=32
+round_trip: OK
+tamper_implicit_rejection: OK
+operation                         n       min_us      mean_us    median_us       p95_us       max_us
+keypair                         200        9.504        9.791        9.595        9.715       22.273
+encaps                          200       10.626       10.963       10.791       10.886       20.742
+decaps                          200       11.908       12.594       11.998       12.088       86.259
+parameter_set: ML-KEM-768
+sizes_bytes: public_key=1184 secret_key=2400 ciphertext=1088 shared_secret=32
+round_trip: OK
+tamper_implicit_rejection: OK
+operation                         n       min_us      mean_us    median_us       p95_us       max_us
+keypair                         200       14.902       15.371       15.073       15.764       26.330
+encaps                          200       15.744       16.245       15.884       15.974       29.414
+decaps                          200       18.487       19.342       18.598       18.729      100.991
+parameter_set: ML-KEM-1024
+sizes_bytes: public_key=1568 secret_key=3168 ciphertext=1568 shared_secret=32
+round_trip: OK
+tamper_implicit_rejection: OK
+operation                         n       min_us      mean_us    median_us       p95_us       max_us
+keypair                         200       19.279       19.913       19.479       20.251       33.531
+encaps                          200       20.711       21.565       20.831       21.061       84.687
+decaps                          200       24.847       25.436       24.957       33.019       35.133
+ALL_CHECKS: OK
+peak_child_rss_kib: 36148
+harness_exit_code: 0

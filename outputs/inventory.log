@@ -1,0 +1,14 @@
+postfiatd_head: 0085a1ff885d6a446369cf73a4430f75af22be55
+lattice_term_hits: 0
+lattice_code_present: NO
+anchor ledger_seq_increment: src/libxrpl/ledger/OpenView.cpp:104:    info_.seq = base_->info().seq + 1;
+anchor ledger_parent_hash: src/libxrpl/ledger/OpenView.cpp:106:    info_.parentHash = base_->info().hash;
+anchor quorum_formula: src/xrpld/app/misc/detail/ValidatorList.cpp:1934:        std::ceil(effectiveUnlSize * 0.67f), std::ceil(unlSize * 0.6f)));
+anchor quorum_comment: src/xrpld/app/misc/detail/ValidatorList.cpp:1900:    // devnet/testnet. For mainnet, this should be reverted to 80%.
+anchor past_seq: src/xrpld/app/tx/detail/Transactor.cpp:521:            return tefPAST_SEQ;
+anchor max_ledger: src/xrpld/app/tx/detail/Transactor.cpp:573:        return tefMAX_LEDGER;
+anchor already_applied: src/xrpld/app/tx/detail/Transactor.cpp:576:        return tefALREADY;
+anchor fee_burn: src/xrpld/app/tx/detail/Transactor.cpp:1420:            ctx_.destroyXRP(fee);
+anchor keytype: include/xrpl/protocol/KeyType.h:28:enum class KeyType {
+anchors_ok: 9/9
+INVENTORY: OK
